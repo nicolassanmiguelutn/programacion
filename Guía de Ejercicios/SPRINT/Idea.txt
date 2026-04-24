@@ -1,0 +1,67 @@
+// Definición de valores
+nombre de tu robot, frase de victoria, que mas??
+definir 2 armas que quiera elegir
+definir que módulo elegir para su robot
+también se le puede definir si quiere ver las opciones disponibles (se le hace un print con listado de armas)
+definir dificultad de la IA
+definir si el jugador esta listo para la batalla
+(validar que el jugador haya elegido las armas y el modulo)
+
+// valores para jugador, opciones disponibles para elegir
+# arma 1
+ya definido nombre, daño, usos por batalla
+#arma 2
+lo mismo
+#arma 3
+etc
+
+#modulo 1
+un modulo que te aumente el daño
+#modulo 2
+un modulo que te de un poco de vida extra
+#modulo 3
+un modulo que actúa de escudo, reduce el daño recibido un 25%
+
+// valores para IA
+# si esta en fácil
+definida vida, tal vez 500, daño? tal vez 200 por turno
+# si esta en normal
+definida vida, 700?, daño 300?
+#dificil
+vida 1000, daño 400
+(es todo un ejemplo)
+
+// valores para la partida
+
+# equipamiento del jugador
+jugadorArma1 = arma elegida
+jugadorArma2 = arma elegida
+jugadorModulo = modulo
+
+# detalles de la ia
+// preguntar la dificultad, aumentar daño y vida correspondiente
+
+mientras esté en batalla (repetir)
+	definido el turno = 0 (si es 1, es turno de la ia, de lo contrario, turno del jugador)
+	mostrar vida del oponente y tu vida (print)
+	preguntar cual de las armas que equipó desea usar
+	se cambia el turno a 1
+	la IA ataca, se baja la vida del jugador dependiendo de cuanto daño haga
+	se muestra en pantalla los daños hechos, y las nuevas vidas de los oponentes
+	se vuelve a redefinir el turno a 0
+	y se vuelve a preguntar al jugador que arma usar
+	y asi consecutivamente
+
+	se hace un break cuando una de las 2 vidas llega a 0
+	mostrar victoria si la vida de la IA llega a 0, de lo contrario derrota
+	1000 monedas si el jugador gana, 500 si pierde
+
+tal vez podemos agregar un sistema de tienda?
+#arma 4
+nombre y daño definido, costo definido, tal vez 1000 monedas?
+
+#etc, más armas
+
+se termina el juego cuando el jugador derrota a la IA en modo difícil
+tal vez la idea sea que al principio el jugador no sea capaz de derrotarla, y tenga que comprar mejores armas con monedas para ganar
+	
